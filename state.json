@@ -1,0 +1,68 @@
+{
+  "version": 9,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config_manager.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "transit_api.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "commute_compass.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "display.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "notifications.py": {
+      "name": "notifications.py",
+      "module": "display",
+      "status": "completed",
+      "dependencies": [
+        "plyer"
+      ],
+      "failures": 1
+    },
+    "input_validator.py": {
+      "name": "input_validator.py",
+      "module": "config",
+      "status": "skipped",
+      "dependencies": [],
+      "failures": 2
+    },
+    "user_preferences.py": {
+      "name": "user_preferences.py",
+      "module": "config",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "caching.py": {
+      "name": "caching.py",
+      "module": "api",
+      "status": "completed",
+      "dependencies": [
+        "sqlite3"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-27T13:32:05.136343"
+}
